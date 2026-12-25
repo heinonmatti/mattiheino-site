@@ -573,6 +573,30 @@ img { max-width: 100%; height: auto; display: block; }
   color: var(--ink-soft);
   font-style: italic;
 }
+/* Tables: the site's sans in ink, rule-coloured lines, tabular figures. A table wider than
+   the column scrolls inside itself, so the page never scrolls sideways on a phone. */
+.post-body table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.4;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.post-body th,
+.post-body td { padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.post-body th { font-size: 12.5px; font-weight: 600; letter-spacing: 0.01em; vertical-align: bottom; border-bottom: 1.5px solid var(--ink-faint); }
+/* Row labels keep proportional figures: Inter's tabular setting also widens the hyphen. */
+.post-body td:first-child { font-variant-numeric: normal; }
+/* A bold run in a data cell ("longest 942") stays on one line; <br> still breaks it. */
+.post-body td + td strong { white-space: nowrap; }
+/* Text columns (left-aligned in the Markdown) keep room for a few words a line. */
+.post-body td[align="left"] { min-width: 9em; }
+/* The network picture (three networks stacked, 1100 x 2936 px) shows at about half the column,
+   centred, so it no longer fills two screens; on a phone it keeps the column's width. */
+.post-body img[src*="time-varying-network"] { width: min(100%, 22rem); margin-inline: auto; }
 .post-hero { margin: var(--gap) 0; }
 
 /* Responsive video + slide embeds (converted WP [youtube]/[vimeo]/[embed]/[slideshare]). */
