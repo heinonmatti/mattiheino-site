@@ -588,12 +588,16 @@ img { max-width: 100%; height: auto; display: block; }
 .post-body th,
 .post-body td { padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
 .post-body th { font-size: 12.5px; font-weight: 600; letter-spacing: 0.01em; vertical-align: bottom; border-bottom: 1.5px solid var(--ink-faint); }
-/* Row labels keep proportional figures: Inter's tabular setting also widens the hyphen. */
-.post-body td:first-child { font-variant-numeric: normal; }
+/* Row labels and text cells keep proportional figures: Inter's tabular setting also widens the hyphen. */
+.post-body td:first-child,
+.post-body td:not([align="center"]):not([align="right"]) { font-variant-numeric: normal; }
 /* A bold run in a data cell ("longest 942") stays on one line; <br> still breaks it. */
 .post-body td + td strong { white-space: nowrap; }
 /* Text columns (left-aligned in the Markdown) keep room for a few words a line. */
 .post-body td[align="left"] { min-width: 9em; }
+/* A list inside a cell: an en dash before each item, with the wrapped lines hanging. */
+.post-body td ul { list-style: "\2013\00a0\00a0"; margin: 4px 0 0; padding-left: 1.15em; }
+.post-body td li + li { margin-top: 3px; }
 /* The network picture (three networks stacked, 1100 x 2936 px) shows at about half the column,
    centred, so it no longer fills two screens; on a phone it keeps the column's width. */
 .post-body img[src*="time-varying-network"] { width: min(100%, 22rem); margin-inline: auto; }

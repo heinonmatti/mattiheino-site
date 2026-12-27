@@ -35,7 +35,7 @@ Kokosimme ajankohtaista tietoa ilmahygienian hyödyistä. Kuka tahansa voi ottaa
 
 |  |
 | --- |
-| **Mitkä puhtaan sisäilman hyödyt ovat tärkeitä sinulle?** **☐** Vähemmän sairauspoissaoloja työpaikalla tai koulussa **☐** Pienempi riski sairastua koronaan tai influenssaan **☐** Tehokkaampaa työntekoa **☐** Helpompaa oppimista **☐** Virkeämpi olo **☐** Vähemmän päänsärkyjä **☐** Vähemmän tunkkainen sisäilma |
+| **Mitkä puhtaan sisäilman hyödyt ovat tärkeitä sinulle?**<br>**☐** Vähemmän sairauspoissaoloja työpaikalla tai koulussa<br>**☐** Pienempi riski sairastua koronaan tai influenssaan<br>**☐** Tehokkaampaa työntekoa<br>**☐** Helpompaa oppimista<br>**☐** Virkeämpi olo<br>**☐** Vähemmän päänsärkyjä<br>**☐** Vähemmän tunkkainen sisäilma |
 
 ## Riittämätön ilmanvaihto lisää sairastumisia
 
@@ -54,7 +54,7 @@ Suojatoimet vähentävät riskiä [kertautuvasti](https://doi.org/10.1016/j.envi
 
 |  |
 | --- |
-| **Mitä eroa on ilmanvaihdolla, ilmanpuhdistuksella ja ilmastoinnilla?**  - [Ilmanvaihdolla](https://www.sisailmayhdistys.fi/Terveelliset-tilat/Sisailmasto/Ilmanvaihdon-vaikutus) tarkoitetaan **sisäilman korvaamista ulkoa tulevalla ilmalla** ja epäpuhtauksien poistamista sisäilmasta. - [Ilmanpuhdistuksella](https://www.hengitysliitto.fi/kodin-sisailma-ja-kunnossapito/sisailman-laatu/sisailman-epapuhtaudet-ja-hajut/ilmanpuhdistimet/) sisäilmasta **poistetaan epäpuhtauksia**. Mekaaninen ilmanpuhdistus (esim. HEPA- tai EPA-suodatus) on suositeltava puhdistusmenetelmä. Se ei tuota ilmaan haitta-aineita, kuten otsonia, toisin kuin otsonaattorit. - [Ilmastoinnilla](https://www.sisailmayhdistys.fi/Terveelliset-tilat/Sisailmasto/Ilmanvaihdon-vaikutus) **säädellään tulo- ja kierrätysilman ominaisuuksia**, kuten lämpötilaa, kosteutta ja puhtautta. |
+| **Mitä eroa on ilmanvaihdolla, ilmanpuhdistuksella ja ilmastoinnilla?**<ul><li>[Ilmanvaihdolla](https://www.sisailmayhdistys.fi/Terveelliset-tilat/Sisailmasto/Ilmanvaihdon-vaikutus) tarkoitetaan **sisäilman korvaamista ulkoa tulevalla ilmalla** ja epäpuhtauksien poistamista sisäilmasta.</li><li>[Ilmanpuhdistuksella](https://www.hengitysliitto.fi/kodin-sisailma-ja-kunnossapito/sisailman-laatu/sisailman-epapuhtaudet-ja-hajut/ilmanpuhdistimet/) sisäilmasta **poistetaan epäpuhtauksia**. Mekaaninen ilmanpuhdistus (esim. HEPA- tai EPA-suodatus) on suositeltava puhdistusmenetelmä. Se ei tuota ilmaan haitta-aineita, kuten otsonia, toisin kuin otsonaattorit.</li><li>[Ilmastoinnilla](https://www.sisailmayhdistys.fi/Terveelliset-tilat/Sisailmasto/Ilmanvaihdon-vaikutus) **säädellään tulo- ja kierrätysilman ominaisuuksia**, kuten lämpötilaa, kosteutta ja puhtautta.</li></ul> |
 
 ## Hyvällä sisäilmalla taloudellista hyötyä
 

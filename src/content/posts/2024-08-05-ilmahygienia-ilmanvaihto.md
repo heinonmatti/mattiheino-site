@@ -87,25 +87,25 @@ Lisätietoa ja työkaluja riittävän ilmanvaihdon laskemiseen ovat [REHVA](http
 
 |  |
 | --- |
-| **Esimerkki mitoituksesta päiväkodin tiloissa**  - Päiväkotiryhmässä on 12 lasta ja 3 aikuista. - Ilmanvaihto nykyisellään on 7 l/s/hlö. - Jotta päästäisiin esimerkiksi 15 l/s/hlö tavoitteeseen, ilmanvaihtoa tulisi lisätä 8 l/s/hlö (15-7 = 8). - Ilmanpuhdistimen tulisi tuottaa lisää puhdasta ilmaa 432 CADR. Siispä tilaan pitäisi tuoda 1-3 ilmanpuhdistinta mallista riippuen. - Ilmanpuhdistinten kanssa on hyvä huomioida myös äänihaitta. Tavoitetasoon tulisi päästä ilman, että puhdistin tuottaa liian suurta melua. |
+| **Esimerkki mitoituksesta päiväkodin tiloissa**<ul><li>Päiväkotiryhmässä on 12 lasta ja 3 aikuista.</li><li>Ilmanvaihto nykyisellään on 7 l/s/hlö.</li><li>Jotta päästäisiin esimerkiksi 15 l/s/hlö tavoitteeseen, ilmanvaihtoa tulisi lisätä 8 l/s/hlö (15-7 = 8).</li><li>Ilmanpuhdistimen tulisi tuottaa lisää puhdasta ilmaa 432 CADR. Siispä tilaan pitäisi tuoda 1-3 ilmanpuhdistinta mallista riippuen.</li><li>Ilmanpuhdistinten kanssa on hyvä huomioida myös äänihaitta. Tavoitetasoon tulisi päästä ilman, että puhdistin tuottaa liian suurta melua.</li></ul> |
 
 ## Kuka voi tehdä mitäkin?
 
 | Kuka? | Mitä voisin tehdä? |
 | --- | --- |
 | **Yksilö/ Kaikki** | Tuuleta ikkunoita avaamalla, 5 minuuttia kerran tunnissa – huomioiden siitepölykausi ja katupöly. |
-| Tehosta ilmanvaihtoa koneellisella poistolla, esimerkiksi liesituulettimella. |
-| Käytä ilmanpuhdistimia, jotka suodattavat ilmasta epäpuhtauksia. |
-| Käytä hiilidioksidimittaria. |
-| Käytä hengityssuojainta (FFP2 tai FFP3; ks. myös [ohjeistuksemme](https://citizenshield.fi/2021/08/19/tiivis-maski-on-paras-maski/)). |
-| Ehdota näiden ilmahygieniatoimien käyttöön ottamista harrastuksissa, koulussa, työpaikalla tai kotijuhlissa. |
-| **Taloyhtiö\*** | Tilatkaa: - Rakennuksen ilmanvaihtojärjestelmän kunnon tarkastaminen - Suodattimien vaihto - Ilmanvaihtokanavien puhdistaminen. |
+| | Tehosta ilmanvaihtoa koneellisella poistolla, esimerkiksi liesituulettimella. |
+| | Käytä ilmanpuhdistimia, jotka suodattavat ilmasta epäpuhtauksia. |
+| | Käytä hiilidioksidimittaria. |
+| | Käytä hengityssuojainta (FFP2 tai FFP3; ks. myös [ohjeistuksemme](https://citizenshield.fi/2021/08/19/tiivis-maski-on-paras-maski/)). |
+| | Ehdota näiden ilmahygieniatoimien käyttöön ottamista harrastuksissa, koulussa, työpaikalla tai kotijuhlissa. |
+| **Taloyhtiö\*** | Tilatkaa:<ul><li>Rakennuksen ilmanvaihtojärjestelmän kunnon tarkastaminen</li><li>Suodattimien vaihto</li><li>Ilmanvaihtokanavien puhdistaminen.</li></ul> |
 | **Asunto-osakeyhtiön osakas\*** | Puhdista korvaus-, poisto- tai tuloilmaventtiilit. |
-| **Omakotitalon omistaja\*** | Järjestä: - Ilmanvaihdon toiminnasta huolehtiminen - Suodattimien vaihdot - Puhdistaminen: järjestelmä, venttiilit (tuloilma,korvausilma, poistoilma) puhdistaminen. |
+| **Omakotitalon omistaja\*** | Järjestä:<ul><li>Ilmanvaihdon toiminnasta huolehtiminen</li><li>Suodattimien vaihdot</li><li>Puhdistaminen: järjestelmä, venttiilit (tuloilma, korvausilma, poistoilma).</li></ul> |
 | **Työpaikan johto tai vastuuhenkilö(t)** | Laatikaa ohjeistus työpaikan ilmanvaihtokäytänteistä. Kerro esimerkiksi, missä tiloissa työntekijät saavat tuulettaa omatoimisesti. |
-| Hankkikaa välineitä, kuten hiilidioksidimittareita ja ilmanpuhdistimia. |
-| Järjestäkää ilmanvaihdon riittävyyden arviointi ja seuranta. |
+| | Hankkikaa välineitä, kuten hiilidioksidimittareita ja ilmanpuhdistimia. |
+| | Järjestäkää ilmanvaihdon riittävyyden arviointi ja seuranta. |
 | **Kuntapäättäjät, virkahenkilöt** | Mahdollistakaa ilmanpuhdistinten järjestäminen kouluihin ja muihin kunnan tiloihin. |
-| Mahdollistakaa kunnan tilojen riittävän ilmanvaihdon varmistaminen ja mahdolliset ilmanvaihtoremontit. |
+| | Mahdollistakaa kunnan tilojen riittävän ilmanvaihdon varmistaminen ja mahdolliset ilmanvaihtoremontit. |
 
 \*Lisätietoa [THL:n sivuilla](https://thl.fi/fi/web/ymparistoterveys/sisailma/miten-voin-yllapitaa-sisailman-laatua-).
